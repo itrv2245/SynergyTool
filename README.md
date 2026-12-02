@@ -74,4 +74,4 @@ Il programma include anche operazioni avanzate (segnate come *avanzato*) che mod
 
 ---
 
-© Synergy Tool — Renato
+© Synergy Tool
